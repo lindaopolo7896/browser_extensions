@@ -1,0 +1,206 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: hsl(200, 60%, 99%);
+}
+
+.extensions {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin: auto;
+  width: 90%;
+  gap: 20px;
+}
+
+.header,
+.titles {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 40px;
+  width: 90%;
+  margin: 15px auto;
+  border-radius: 20px;
+}
+
+.header,
+.extension-card,
+.btns {
+  background: #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12), 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.extension-card {
+  padding: 20px;
+  border-radius: 20px;
+}
+
+.extension-titles {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.title-holder {
+  line-height: 1.4;
+}
+
+.title-holder p {
+  color: hsl(226, 11%, 37%);
+  width: 70%;
+}
+
+.toggle-buttons {
+  margin-top: 10%;
+}
+
+.remove-btn {
+  padding: 8px 20px;
+  border-radius: 20px;
+  border: 1px solid hsl(226, 11%, 37%);
+  background: transparent;
+  color: hsl(227, 75%, 14%);
+  cursor: pointer;
+  transition: all 0.5s ease;
+}
+
+.remove-btn:hover {
+  color: white;
+  background-color: hsl(3, 77%, 44%);
+  border: none;
+}
+
+.toggle-buttons {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ext-logo {
+  width: 10%;
+}
+
+.btns-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10%;
+}
+
+.btns {
+  padding: 8px 12px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+}
+
+.btns.active {
+  background-color: hsl(3, 77%, 44%);
+  color: white;
+  transition: all 0.5s ease;
+}
+
+.btns:hover {
+  background-color: hsl(3, 71%, 56%);
+  color: white;
+  transition: all 0.5s ease;
+}
+
+.switch {
+  border-radius: 10px;
+  border: 1px solid black;
+  cursor: pointer;
+  padding: 5px;
+}
+
+.switch:hover {
+  background-color: hsl(0, 0%, 90%);
+}
+
+.light {
+  display: block;
+}
+
+.dark {
+  display: none;
+}
+
+.switch.open .light {
+  display: none;
+}
+
+.switch.open .dark {
+  display: block;
+}
+
+/* From Uiverse.io by zanina-yassine */
+
+.container {
+  width: 51px;
+  height: 25px;
+  position: relative;
+}
+
+.switch-slider {
+  width: 100%;
+  height: 100%;
+  display: block;
+  background-color: #e9e9eb;
+  border-radius: 16px;
+  cursor: pointer;
+  position: relative;
+  transition: background-color 0.2s ease-out;
+}
+
+.switch-slider input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+  position: absolute;
+}
+
+.slider {
+  width: 22px;
+  height: 22px;
+  position: absolute;
+  left: 2px;
+  top: 2px;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.15), 0px 3px 1px rgba(0, 0, 0, 0.06);
+  transition: all 0.2s ease-out;
+}
+
+.switch-slider input:checked + .slider {
+  transform: translateX(24px);
+}
+
+.switch-slider:has(input:checked) {
+  background-color: hsl(3, 77%, 44%);
+}
+
+.main.darked .header,
+.main.darked .extension-card {
+  background-color: hsl(226, 25%, 17%);
+}
+
+.main.darked {
+  background: linear-gradient(180deg, #040918 0%, #091540 100%);
+}
+
+.main.darked h2,
+.main.darked h4,
+.main.darked .remove-btn {
+  color: white;
+}
+
+.main.darked p {
+  color: hsl(0, 0%, 78%);
+}
+.main.darked .extension-card {
+  border: 1px solid hsl(226, 11%, 37%);
+}

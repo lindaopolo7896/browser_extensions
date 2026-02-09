@@ -225,6 +225,14 @@ body {
   color: hsl(227, 75%, 14%);
 }
 
+.attribution {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  gap: 5px;
+}
+
 /* Responsiveness  */
 @media screen and (max-width: 1024px) {
 }

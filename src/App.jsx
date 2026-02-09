@@ -92,6 +92,13 @@ function App() {
       </div>
 
       <div className="extensionCards">{filteredData}</div>
+      <div class="attribution">
+        Challenge by
+        <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">
+          Frontend Mentor
+        </a>
+        . Coded by <a href="https://linda-opolo.vercel.app/">Eleanor Opolo</a>.
+      </div>
     </div>
   );
 }

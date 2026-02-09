@@ -1,0 +1,251 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family:
+    "Noto Sans",
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    sans-serif;
+}
+
+/* Heading  */
+.main {
+  padding: 2rem 5rem;
+  background: linear-gradient(180deg, #ebf2fc 0%, #eef8f9 100%);
+  height: 120vh;
+}
+
+.heading {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: white;
+  box-shadow: 0 2px 6px hsl(0, 0%, 93%);
+  padding: 0.5rem 2rem;
+  border-radius: 20px;
+}
+
+.toggle {
+  padding: 5px;
+  border: none;
+  cursor: pointer;
+  background-color: hsl(0, 0%, 93%);
+  border-radius: 5px;
+  transition: all 0.3s ease-in-out;
+}
+
+.toggle:hover {
+  background-color: hsl(0, 0%, 78%);
+}
+
+.sun,
+.moon {
+  font-size: 25px;
+}
+
+.sun {
+  color: white;
+}
+
+/* Nav  */
+
+.nav {
+  margin-top: 15px;
+}
+.nav,
+.navList {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navList {
+  gap: 2rem;
+}
+
+.navList li {
+  list-style: none;
+  background-color: white;
+  box-shadow: 0 2px 6px hsl(0, 0%, 93%);
+  border-radius: 10rem;
+  padding: 1px 10px;
+  cursor: pointer;
+}
+
+.navList li.active {
+  background-color: hsl(3, 77%, 44%);
+  color: white;
+}
+
+/* Extension Card  */
+.extensionCards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  padding-top: 1rem;
+  gap: 2rem;
+}
+
+.extensionCard {
+  background-color: white;
+  box-shadow: 0 2px 6px hsl(0, 0%, 93%);
+  border-radius: 20px;
+  padding: 2rem;
+}
+
+.extensionDetails {
+  display: flex;
+  align-items: start;
+  gap: 1rem;
+}
+
+.setters {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.removeBtn {
+  padding: 8px 12px;
+  background-color: transparent;
+  border: 1px solid hsl(226, 11%, 37%);
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.removeBtn:hover {
+  color: white;
+
+  border: none;
+  background-color: hsl(3, 77%, 44%);
+}
+
+.switch {
+  font-size: 17px;
+  position: relative;
+  display: inline-block;
+  width: 2.4em;
+  height: 1.3em;
+}
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  inset: 0;
+  background: hsl(226, 11%, 37%);
+  border-radius: 50px;
+  transition: all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 1em;
+  width: 1em;
+  left: 0.3em;
+  bottom: 0.1em;
+  background-color: white;
+  border-radius: 50px;
+  box-shadow: 0 0px 20px rgba(0, 0, 0, 0.4);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.switch input:checked + .slider {
+  background-color: hsl(3, 77%, 44%);
+}
+
+.switch input:focus + .slider {
+  box-shadow: 0 0 1px hsl(3, 86%, 64%);
+}
+
+.switch input:checked + .slider:before {
+  transform: translateX(1em);
+  width: 1em;
+  height: 1em;
+  bottom: 0.1em;
+}
+
+/* Dark Mode  */
+.main.dark {
+  background: linear-gradient(180deg, #040918 0%, #091540 100%);
+}
+.main.dark .heading {
+  background-color: hsl(226, 25%, 17%);
+  box-shadow: none;
+}
+
+.main.dark .toggle {
+  background-color: hsl(225, 23%, 24%);
+}
+
+.main.dark .toggle:hover {
+  background-color: hsl(226, 11%, 37%);
+}
+
+.main.dark .extensionCard {
+  background-color: hsl(226, 25%, 17%);
+  box-shadow: none;
+  border: 1px solid hsl(0, 0%, 78%);
+}
+
+.main.dark .extensionCard h3,
+.main.dark .removeBtn,
+.main.dark h1 {
+  color: white;
+}
+
+.main.dark p {
+  color: hsl(0, 0%, 78%);
+}
+
+.main.dark .navList li {
+  box-shadow: none;
+  background-color: hsl(226, 11%, 37%);
+  border: 1px solid white;
+  color: white;
+}
+
+.main.dark .navList li.active {
+  background-color: hsl(3, 77%, 44%);
+  border: none;
+  color: hsl(227, 75%, 14%);
+}
+
+/* Responsiveness  */
+@media screen and (max-width: 1024px) {
+  .main {
+    height: auto;
+  }
+}
+@media screen and (max-width: 912px) {
+  .extensionCards {
+    grid-template-columns: repeat(2, 1fr);
+    padding-bottom: 4rem;
+  }
+}
+
+@media screen and (max-width: 440px) {
+  .main {
+    padding: 2rem 1rem;
+    height: auto;
+  }
+  .extensionCards {
+    grid-template-columns: repeat(1, 1fr);
+    padding-bottom: 4rem;
+  }
+  .nav {
+    flex-direction: column;
+  }
+}

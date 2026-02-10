@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import ExtensionCard from "./components/ExtensionCard";
 import { IoSunnyOutline } from "react-icons/io5";
 import { IoMoonOutline } from "react-icons/io5";
-import Logo from "../src/assets/images/logo.svg";
+import Logo from "/images/logo.svg";
 
 import "./App.css";
 
